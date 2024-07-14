@@ -11,3 +11,5 @@
   * teamId-designId.json
   * teamId-designId.json
   * teamId-designId.json
+
+We need to make sure that the token passed contains the requested teamId + designId to write to for panelpage directory.

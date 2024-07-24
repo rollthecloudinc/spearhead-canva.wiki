@@ -16,3 +16,7 @@ API for devs to pull data and use within their own applications.
 
 * Creating opensearch templates to expose data outside dashboards.
 
+## Extensibility
+
+Lastly, briefly go through extension system using SOLIDS.
+

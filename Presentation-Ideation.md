@@ -12,3 +12,5 @@ Once user has access to dashboards they can freely access the data themselves. S
 
 API for devs to pull data and use within their own applications.
 
+* Creating opensearch templates to expose data outside dashboards.
+

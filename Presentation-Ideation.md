@@ -20,5 +20,5 @@ API for devs to pull data and use within their own applications.
 
 Lastly, briefly go through extension system using SOLIDS.
 
-## Vial
+## SCI Monitoring
 
